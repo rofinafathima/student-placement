@@ -1,0 +1,9 @@
+{
+  "name": "student-placement-management-system",
+  "version": "1.0.0",
+  "scripts": {
+    "start-frontend": "cd student_placement && npm run dev",
+    "start-backend": "cd server && node index.js",
+    "install-all": "npm install && cd student_placement && npm install && cd ../server && npm install"
+  }
+}
